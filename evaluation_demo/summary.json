@@ -1,0 +1,16 @@
+{
+  "model-A": {
+    "cases": 3,
+    "pass": 2,
+    "review": 0,
+    "error": 1,
+    "mean_valid": 7.984
+  },
+  "model-B": {
+    "cases": 3,
+    "pass": 1,
+    "review": 1,
+    "error": 1,
+    "mean_valid": 6.828
+  }
+}

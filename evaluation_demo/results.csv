@@ -1,0 +1,7 @@
+﻿case,model,prompt,sc,pq,overall,status,error
+shirt-01,model-A,white background; keep red shirt,8.0,9.0,8.48528137423857,pass,
+shirt-01,model-B,white background; keep red shirt,4.0,8.0,5.656854249492381,review,
+dress-02,model-A,retain dress pattern,7.0,8.0,7.483314773547883,pass,
+dress-02,model-B,retain dress pattern,8.0,8.0,8.0,pass,
+bag-03,model-B,keep original logo,,,,error,request timeout
+bag-03,model-A,keep original logo,,,,error,"score outside [0, 10]"

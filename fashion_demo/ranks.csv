@@ -1,0 +1,4 @@
+﻿query,target,top1,similarity,rank,hit_at_1,hit_at_3,reciprocal_rank
+red-text,red-shirt,red-shirt,0.9988,1,True,True,1.0
+dress-image,dress,dress,1.0,1,True,True,1.0
+ambiguous,red-shirt,blue-shirt,0.9363,2,False,True,0.5
